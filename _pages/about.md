@@ -34,6 +34,7 @@ I am always open to discussions and collaborations! If you share an interest in 
   <ul style="list-style-type: none; margin-left: 0; line-height: 1.6;"> -->
   <div style="max-height: 120px; overflow-y: auto; padding: 10px;">
   <ul style="margin: 0; padding-left: 20px;">
+    <li><b>2026-10-28</b>: 🎉🎉 One paper is accepted by Journal of Software (软件学报)!</li>
     <li><b>2026-05-11</b>: 🎉🎉 FedIGA is accepted by IEEE TMM!</li>
     <li><b>2026-05-01</b>: 🎉🎉 DecoVer is accepted by ICML 2026! Congrats to co-authors!</li>
     <li><b>2026-04-22</b>: 🎉🎉 Fed-C<span style="font-family: Helvetica, Arial, sans-serif;">&amp;</span>E is accepted by IEEE TIFS! Congrats to co-authors!</li>
@@ -359,6 +360,10 @@ Xiangbo Shu, **Binqian Xu**, Liyan Zhang, Jinhui Tang
 - **Third Prize**, 9th LanQiao Cup National Finals, 2018
 
 # 🛎 Academic Service
+
+**Area Chair (AC):**
+- International Conference on Learning Representations (ICLR 2026)
+- International Conference on Machine Learning (ICML 2027, invited)
 
 **Journal Reviewer:**
 - International Journal of Computer Vision (IJCV)
