@@ -34,7 +34,10 @@ I am always open to discussions and collaborations! If you share an interest in 
   <ul style="list-style-type: none; margin-left: 0; line-height: 1.6;"> -->
   <div style="max-height: 120px; overflow-y: auto; padding: 10px;">
   <ul style="margin: 0; padding-left: 20px;">
+    <li><b>2026-12-01</b>: 🎉🎉 One paper is accepted by AAAI 2027! Congrats to co-authors!</li>
+    <li><b>2026-11-15</b>: 🎉🎉 One paper is accepted by IEEE TGRS! Congrats to co-authors!</li>
     <li><b>2026-10-28</b>: 🎉🎉 One paper is accepted by Journal of Software (软件学报)!</li>
+    <li><b>2026-08-25</b>: 🎉🎉 One paper is accepted by IEEE TCSVT! Congrats to co-authors!</li>
     <li><b>2026-05-11</b>: 🎉🎉 FedIGA is accepted by IEEE TMM!</li>
     <li><b>2026-05-01</b>: 🎉🎉 DecoVer is accepted by ICML 2026! Congrats to co-authors!</li>
     <li><b>2026-04-22</b>: 🎉🎉 Fed-C<span style="font-family: Helvetica, Arial, sans-serif;">&amp;</span>E is accepted by IEEE TIFS! Congrats to co-authors!</li>
@@ -56,6 +59,52 @@ I am always open to discussions and collaborations! If you share an interest in 
 <span class='anchor' id='selected-publications'></span>
 # 📝 Selected Publications (\* Equal Contribution, ✉ Corresponding Author)
 
+## Evolving Agent
+
+<div class='paper-box'>
+  <div class='paper-box-image' style="flex: 0.3; min-width: 200px;">
+    <div>
+      <div class="badge">arXiv 2026</div>
+      <img src='images/ConflictGuide.png' alt="ConflictGuide: conflict identification and two-stage evolution framework" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1" style="flex: 0.7; padding-left: 20px;">
+
+[ConflictGuide: AutoResearch Improves When Competing Behaviors Are Made Visible](https://arxiv.org/pdf/2609.39933)
+
+**Binqian Xu**, Qiran Zou, Xiangbo Shu, and Dianbo Liu
+
+*arXiv preprint arXiv:2609.39933*, 2026
+
+<div>
+<a href="https://arxiv.org/pdf/2609.39933"><strong>[pdf]</strong></a>
+</div>
+
+  </div>
+</div>
+
+<div class='paper-box'>
+  <div class='paper-box-image' style="flex: 0.3; min-width: 200px;">
+    <div>
+      <div class="badge">ACL 2026</div>
+      <img src='images/DeGAML-LLM.PNG' alt="DeGAML-LLM" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1" style="flex: 0.7; padding-left: 20px;">
+
+[Decoupling Generalization and Adaptation in Meta-Learning for Large Language Models]()
+
+Nitin Vetcha, **Binqian Xu**, and Dianbo Liu
+
+*The 64th Annual Meeting of the Association for Computational Linguistics* (**ACL**), 2026
+
+<div>
+<a href=""><strong>[pdf]</strong></a> | <a href=""><strong>[code]</strong></a>
+</div>
+
+  </div>
+</div>
+
 ## Task Planning
 
 <div class='paper-box'>
@@ -72,30 +121,6 @@ I am always open to discussions and collaborations! If you share an interest in 
 YiXiang Jiang\*, **Binqian Xu**\*✉, and Xiangbo Shu✉
 
 *Forty-third International Conference on Machine Learning* (**ICML**), 2026
-
-<div>
-<a href=""><strong>[pdf]</strong></a> | <a href=""><strong>[code]</strong></a>
-</div>
-
-  </div>
-</div>
-
-## Evolving Agent
-
-<div class='paper-box'>
-  <div class='paper-box-image' style="flex: 0.3; min-width: 200px;">
-    <div>
-      <div class="badge">ACL 2026</div>
-      <img src='images/DeGAML-LLM.PNG' alt="DeGAML-LLM" width="100%">
-    </div>
-  </div>
-  <div class='paper-box-text' markdown="1" style="flex: 0.7; padding-left: 20px;">
-
-[Decoupling Generalization and Adaptation in Meta-Learning for Large Language Models]()
-
-Nitin Vetcha, **Binqian Xu**, and Dianbo Liu
-
-*The 64th Annual Meeting of the Association for Computational Linguistics* (**ACL**), 2026
 
 <div>
 <a href=""><strong>[pdf]</strong></a> | <a href=""><strong>[code]</strong></a>
