@@ -34,6 +34,8 @@ I am always open to discussions and collaborations! If you share an interest in 
   <ul style="list-style-type: none; margin-left: 0; line-height: 1.6;"> -->
   <div style="max-height: 120px; overflow-y: auto; padding: 10px;">
   <ul style="margin: 0; padding-left: 20px;">
+    <li><b>2026-12-15</b>: 🎉🎉 One paper is accepted by IEEE TNNLS! Congrats to co-authors!</li>
+    <li><b>2026-12-14</b>: 🎉🎉 FedMLLM is accepted by IEEE TKDE!</li>
     <li><b>2026-12-01</b>: 🎉🎉 One paper is accepted by AAAI 2027! Congrats to co-authors!</li>
     <li><b>2026-11-15</b>: 🎉🎉 One paper is accepted by IEEE TGRS! Congrats to co-authors!</li>
     <li><b>2026-10-28</b>: 🎉🎉 One paper is accepted by Journal of Software (软件学报)!</li>
@@ -220,7 +222,7 @@ ZhiXuanLi\*, **Binqian Xu\***, Xiangbo Shu, Jiachao Zhang, Yazhou Yao, Guo-Sen X
 <div class='paper-box'>
   <div class='paper-box-image' style="flex: 0.3; min-width: 200px;">
     <div>
-      <div class="badge">arXiv 2025</div>
+      <div class="badge">IEEE TKDE 2026</div>
       <img src='images/FedMLLM.png' alt="FedMLLM" width="100%">
     </div>
   </div>
@@ -228,9 +230,9 @@ ZhiXuanLi\*, **Binqian Xu\***, Xiangbo Shu, Jiachao Zhang, Yazhou Yao, Guo-Sen X
 
 [FedMLLM: Federated Fine-tuning MLLM on Multimodal Heterogeneity Data](https://arxiv.org/pdf/2411.14717)
 
-**Binqian Xu**, Xiangbo Shu, Haiyang Mei, Guo-Sen Xie, Basura Fernando, Jinhui Tang
+**Binqian Xu**, Haiyang Mei, Guo-Sen Xie, Qianpiao Ma, Basura Fernando, Xiangbo Shu
 
-*arXiv preprint arXiv:2411.14717*, 2025
+*IEEE Transactions on Knowledge and Data Engineering* (**IEEE TKDE**), 2026
 
 <!-- [**[pdf]**](https://arxiv.org/pdf/2411.14717) | [**[code]**](https://github.com/1xbq1/FedMLLM)  -->
 <a href="https://arxiv.org/pdf/2411.14717"><strong>[pdf]</strong></a> | <a href="https://github.com/1xbq1/FedMLLM"><strong>[code]</strong></a>
